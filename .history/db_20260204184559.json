@@ -1,0 +1,53 @@
+{
+  "subject": [
+    {
+      "name": "Cấu trúc dữ liệuuuu1",
+      "credit": 4,
+      "category": "Cơ sở",
+      "teacher": "Lê Văn Cc",
+      "id": 3
+    },
+    {
+      "id": 4,
+      "name": "Lập trình C",
+      "credit": 4,
+      "category": "Đại cương",
+      "teacher": "Phạm Văn D"
+    },
+    {
+      "id": 5,
+      "name": "aasss",
+      "credit": 5,
+      "category": "Chuyên ngành",
+      "teacher": "sssss"
+    },
+    {
+      "id": 6,
+      "name": "Lập trình TSS",
+      "credit": 6,
+      "category": "Đại cương",
+      "teacher": "Phạm Văn Donggg"
+    },
+    {
+      "id": 9,
+      "name": "ReactJS Nâng Caoo",
+      "credit": 4,
+      "category": "Chuyên ngành",
+      "teacher": "Nguyễn Văn AF"
+    },
+    {
+      "id": 10,
+      "name": "ReactJS Cơ Bản",
+      "credit": 5,
+      "category": "Chuyên ngành",
+      "teacher": "Nguyễn Văn Aaa"
+    },
+    {
+      "name": "abcc",
+      "credit": 1,
+      "category": "Chuyên ngành",
+      "teacher": "xyzz",
+      "id": 11
+    }
+  ]
+}

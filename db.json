@@ -1,0 +1,43 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Mưa Đỏ",
+      "poster": "https://example.com/mua-do.jpg ",
+      "duration": 120,
+      "category": "Hành động  "
+    },
+    {
+      "id": 1,
+      "title": "Mưa Đỏ",
+      "poster": "https://example.com/mua-do.jpg ",
+      "duration": 120,
+      "category": "Hành động  "
+    },
+    {
+      "title": "aa",
+      "duration": "222",
+      "category": "222",
+      "id": 2
+    },
+    {
+      "title": "kkk",
+      "duration": "1235",
+      "category": "15666",
+      "id": 3
+    },
+    {
+      "title": "adadsd56",
+      "duration": "333",
+      "category": "adđ",
+      "id": 4
+    },
+    {
+      "title": "123",
+      "duration": 2,
+      "category": "Viễn Tưởng",
+      "id": 5
+    }
+  ],
+  "users": []
+}
